@@ -1,0 +1,149 @@
+/* Beginner-friendly design - Strictly 3 Colors */
+/* Color 1: White/Light Gray (#f3f4f6, #ffffff) for backgrounds */
+/* Color 2: Dark Gray (#1f2937) for text, borders, and tables */
+/* Color 3: Blue (#2563eb) for accent, buttons, links, and titles */
+
+body {
+    background-color: #f3f4f6;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 2px solid #1f2937;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #2563eb;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #1f2937;
+    font-size: 16px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #1f2937;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #2563eb;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 1px solid #1f2937;
+    border-radius: 6px;
+}
+
+/* Forms and Inputs */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #1f2937;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: 1px solid #2563eb;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-export {
+    margin-bottom: 20px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 1px solid #1f2937;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f3f4f6;
+    font-weight: bold;
+}
+
+/* Alerts and Notifications */
+.alert {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid #1f2937;
+}
+
+.alert-success {
+    background-color: #ffffff;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.alert-danger {
+    background-color: #ffffff;
+    color: #ef4444;
+    border: 2px solid #ef4444;
+}
+
+.alert ul {
+    margin: 5px 0 0 20px;
+    padding: 0;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #1f2937;
+    border-top: 1px solid #1f2937;
+    padding-top: 15px;
+}
